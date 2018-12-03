@@ -1,1 +1,1 @@
-- Reference: [Single-QTL analysis](https://drive.google.com/file/d/1_Waih5yughjJdTDmfTro_0Gkm6lfS0g0/view?usp=sharing)
+- Reference: [Single-QTL analysis](https://drive.google.com/file/d/1_Waih5yughjJdTDmfTro_0Gkm6lfS0g0/view?usp=sharing), [Full Book](https://drive.google.com/file/d/1oGnODjd3oof_g3JXYZJs9tcHd0ecUNFF/view?usp=sharing)
